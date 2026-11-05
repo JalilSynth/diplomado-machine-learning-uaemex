@@ -1,0 +1,27 @@
+# Entornos y cachés
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Datos pesados (ver README de cada módulo)
+**/datos/creditcard.csv
+**/datos/movie_data.csv
+**/datos/viviendas_lim.csv
+05-deep-learning-pytorch/datos/*
+!05-deep-learning-pytorch/datos/series/
+!05-deep-learning-pytorch/datos/insurance.csv
+!05-deep-learning-pytorch/datos/personality_dataset.csv
+*.pt
+*.pth
+*.tar.gz
+mnist.pkl.gz
+
+# Modelos generados al ejecutar los notebooks
+*.joblib
+04-pyspark/modelo_*/
+spark-warehouse/
+metastore_db/
+derby.log

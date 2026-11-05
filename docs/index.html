@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diplomado en Machine Learning · Jalil Muñoz Robles</title>
+<meta name="description" content="Reportes del Diplomado Superior en Machine Learning (UAEMex): KNN, ensambles, PCA, clustering, PySpark y Deep Learning con PyTorch.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f0;--surface:#fffdf8;--ink:#1d2321;--muted:#5d6762;--line:#e2ddd2;--accent:#0f6e6a;--accent-soft:#e3efed;--warm:#c4572e}
+@media (prefers-color-scheme:dark){:root{--bg:#141817;--surface:#1b201f;--ink:#e9ece8;--muted:#a1aba6;--line:#2c3331;--accent:#5cc2b8;--accent-soft:#1f2e2c;--warm:#e98a62}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+.eyebrow{font:500 13px "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+h1{font-family:Fraunces,serif;font-weight:650;font-size:clamp(34px,6vw,56px);line-height:1.05;margin:14px 0 16px;letter-spacing:-.01em}
+.lede{max-width:640px;color:var(--muted);font-size:18px;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.meta a,.chip{font:500 13px "IBM Plex Mono",monospace;padding:6px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink);text-decoration:none;background:var(--surface)}
+.meta a:hover{border-color:var(--accent);color:var(--accent)}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+.mod-head{display:grid;grid-template-columns:72px 1fr;gap:16px;align-items:baseline;margin-bottom:20px}
+.num{font-family:Fraunces,serif;font-size:44px;color:var(--warm);line-height:1}
+h2{font-family:Fraunces,serif;font-weight:500;font-size:26px;margin:0}
+.mod-head p{margin:4px 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.card{display:block;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--accent);transform:translateY(-1px)}
+.card b{display:block;font-weight:600;margin-bottom:4px}
+.card span{font-size:14px;color:var(--muted)}
+.card.feat{background:var(--accent-soft);border-color:transparent}
+.tag{display:inline-block;font:500 11px "IBM Plex Mono",monospace;color:var(--accent);margin-bottom:6px;text-transform:uppercase;letter-spacing:.05em}
+footer{padding:36px 0 60px;color:var(--muted);font-size:14px}
+@media (max-width:560px){.mod-head{grid-template-columns:1fr;gap:4px}header{padding-top:48px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">UAEMex · Facultad de Ciencias · 2026</div>
+  <h1>Diplomado Superior en<br>Machine Learning</h1>
+  <p class="lede">Reportes de Jalil Muñoz Robles, del KNN a las redes recurrentes: ensambles, PCA, clustering, Spark y Deep Learning con PyTorch.</p>
+  <div class="meta">
+    <a href="https://github.com/JalilSynth/diplomado-machine-learning-uaemex">Repositorio en GitHub</a>
+    <span class="chip">scikit-learn</span><span class="chip">PyTorch</span><span class="chip">PySpark</span><span class="chip">XGBoost</span>
+  </div>
+</header>
+
+<section>
+  <div class="mod-head"><div class="num">01</div><div><h2>Fundamentos con KNN</h2><p>Regresión y clasificación, sesgo-varianza y validación cruzada anidada.</p></div></div>
+  <div class="grid">
+    <a class="card" href="reportes/m1_lab1_knn.html"><b>Laboratorio 1 · KNN</b><span>Gastos médicos (R² = 0.80) y diagnóstico de diabetes (89.7 %).</span></a>
+  </div>
+</section>
+
+<section>
+  <div class="mod-head"><div class="num">02</div><div><h2>Aprendizaje supervisado</h2><p>Árboles, Random Forest, AdaBoost, SVM, regresión lineal y datos desbalanceados.</p></div></div>
+  <div class="grid">
+    <a class="card" href="reportes/m2_compendio.pdf"><b>Compendio del Módulo 2 (PDF)</b><span>Doce actividades con pipelines, GridSearchCV y SMOTE-Tomek.</span></a>
+  </div>
+</section>
+
+<section>
+  <div class="mod-head"><div class="num">03</div><div><h2>PCA y aprendizaje no supervisado</h2><p>Reducción de dimensionalidad, métricas, clustering y estimación de parámetros.</p></div></div>
+  <div class="grid">
+    <a class="card feat" href="reportes/m3_proyecto_reconocimiento_digitos.html"><span class="tag">Proyecto final</span><b>Reconocimiento de dígitos dibujados con el mouse</b><span>PCA (784 → 50) + SVM, ~97 % de exactitud e interfaz de dibujo.</span></a>
+    <a class="card" href="reportes/m3_01_pca_fundamentos.html"><b>PCA paso a paso</b><span>Covarianza y valores propios a mano vs. scikit-learn.</span></a>
+    <a class="card" href="reportes/m3_02_pca_iris.html"><b>PCA en Iris</b><span>Dos componentes conservan ~96 % de la varianza.</span></a>
+    <a class="card" href="reportes/m3_03_pca_clasificacion_cancer_mama.html"><b>PCA y cáncer de mama</b><span>SVM, regresión logística y XGBoost por sensibilidad.</span></a>
+    <a class="card" href="reportes/m3_04_accuracy_vs_recall.html"><b>Accuracy vs. recall</b><span>Fraude vs. personalidad: qué métrica importa.</span></a>
+    <a class="card" href="reportes/m3_05_svm_pca_cancer_mama.html"><b>SVM + PCA</b><span>Kernels RBF y polinomial con validación anidada.</span></a>
+    <a class="card" href="reportes/m3_06_regresion_logistica_pca_cancer_mama.html"><b>Regresión logística + PCA</b><span>Modelo interpretable calibrado por recall.</span></a>
+    <a class="card" href="reportes/m3_07_xgboost_pca_cancer_mama.html"><b>XGBoost + PCA</b><span>¿Le sirve PCA a un modelo de árboles?</span></a>
+    <a class="card" href="reportes/m3_08_clustering_iris.html"><b>Clustering en Iris</b><span>K-means y jerárquico, coeficiente de silueta.</span></a>
+    <a class="card" href="reportes/m3_09_kmeans_fraude.html"><b>K-means para fraude</b><span>Muestreo balanceado y tabla de contingencia.</span></a>
+    <a class="card" href="reportes/m3_10_clustering_jerarquico_fraude.html"><b>Clustering jerárquico para fraude</b><span>Cuatro métodos de enlace comparados.</span></a>
+    <a class="card" href="reportes/m3_estimacion_parametros.html"><span class="tag">Exposición</span><b>Estimación de parámetros</b><span>Insesgadez, consistencia, eficiencia y ECM.</span></a>
+  </div>
+</section>
+
+<section>
+  <div class="mod-head"><div class="num">04</div><div><h2>Machine Learning con PySpark</h2><p>DataFrames, funciones de ventana, pipelines, GBT, Ridge, Lasso y PCA.</p></div></div>
+  <div class="grid">
+    <a class="card" href="reportes/m4_compendio_pyspark.html"><b>Compendio de 11 tareas</b><span>De la manipulación de DataFrames a modelos persistidos con pyspark.ml.</span></a>
+  </div>
+</section>
+
+<section>
+  <div class="mod-head"><div class="num">05</div><div><h2>Deep Learning con PyTorch</h2><p>Redes densas, CNN, transfer learning y redes recurrentes.</p></div></div>
+  <div class="grid">
+    <a class="card" href="reportes/m5_T1_escalamiento_red_regresion.html"><b>T1 · Escalamiento de atributos</b><span>StandardScaler vs. MinMaxScaler con cinco semillas.</span></a>
+    <a class="card" href="reportes/m5_T2_red_neuronal_personalidad.html"><b>T2 · Clasificación de personalidad</b><span>Regularización y paro anticipado: 93.1 %, AUC 0.955.</span></a>
+    <a class="card feat" href="reportes/m5_T3_cnn_fashionmnist_food101.html"><span class="tag">Destacado</span><b>T3 · Red densa vs. CNN</b><span>FashionMNIST 92.0 % y Food101 67.8 % desde cero.</span></a>
+    <a class="card" href="reportes/m5_T4_transfer_learning_resnet18_cifar10.html"><b>T4 · ResNet18 en CIFAR-10</b><span>¿Hacen falta más épocas? 87.2 % con la mejor época.</span></a>
+    <a class="card feat" href="reportes/m5_T5_transfer_learning_flowers102.html"><span class="tag">Destacado</span><b>T5 · Transfer learning en Flowers102</b><span>De 83.0 % a 88.7 % con aumento de datos y fine-tuning.</span></a>
+    <a class="card" href="reportes/m5_T6_pronostico_acciones_red_densa.html"><b>T6 · Pronóstico a un paso</b><span>KO, AAPL y JPM frente al modelo ingenuo.</span></a>
+    <a class="card" href="reportes/m5_T7_pronostico_5_pasos_acciones_mx.html"><b>T7 · Pronóstico a cinco pasos</b><span>CEMEX y Walmex: rezagos y cambio de régimen.</span></a>
+    <a class="card" href="reportes/m5_T8_rnn_lstm_pronostico.html"><b>T8 · RNN y LSTM</b><span>Por qué la tanh impide seguir precios fuera de rango.</span></a>
+  </div>
+</section>
+
+<footer>Jalil Muñoz Robles · Físico (UAEMex) · Data Scientist</footer>
+</div>
+</body>
+</html>

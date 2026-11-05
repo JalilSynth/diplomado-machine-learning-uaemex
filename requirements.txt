@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+xgboost
+joblib
+pillow
+pyspark>=4.0
+torch
+torchvision
+tqdm
+yfinance
+jupyterlab
